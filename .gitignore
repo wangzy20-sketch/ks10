@@ -1,0 +1,9 @@
+# macOS 系统缩略图/目录配置缓存
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器与临时文件
+*.log
+.vscode/
+.idea/
